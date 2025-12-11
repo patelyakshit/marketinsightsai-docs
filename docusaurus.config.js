@@ -36,12 +36,7 @@ const config = {
           showLastUpdateTime: true,
           showLastUpdateAuthor: true,
         },
-        blog: {
-          showReadingTime: true,
-          editUrl: 'https://github.com/patelyakshit/marketinsightsai-docs/tree/main/',
-          blogTitle: 'MarketInsightsAI Blog',
-          blogDescription: 'Updates, tutorials, and insights from MarketInsightsAI',
-        },
+        blog: false, // Disabled - no blog posts yet
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -80,11 +75,6 @@ const config = {
           {
             to: '/docs/api/overview',
             label: 'API Reference',
-            position: 'left',
-          },
-          {
-            to: '/blog',
-            label: 'Blog',
             position: 'left',
           },
           {
@@ -172,8 +162,8 @@ const config = {
                 href: 'https://github.com/patelyakshit/marketinsightsai-backend',
               },
               {
-                label: 'Blog',
-                to: '/blog',
+                label: 'Roadmap',
+                to: '/docs/roadmap',
               },
             ],
           },
